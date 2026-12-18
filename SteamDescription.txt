@@ -1,4 +1,5 @@
-Small fixes and tweaks for other mods, collected in one mod.
+Small fixes and tweaks for other mods, made for my own games and collected in one mod.
+Parts are added when I need them; it does not aim to cover any particular mod.
 Full description of every part is shown in the mod settings.
 
 [h2]How it works[/h2][list]

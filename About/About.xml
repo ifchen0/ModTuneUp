@@ -4,7 +4,7 @@
   <author>ifchen0</author>
   <packageId>ifchen0.modtuneup</packageId>
   <supportedVersions><li>1.6</li><li>1.7</li></supportedVersions>
-  <description>Small fixes and tweaks for other mods, collected in one mod. Each part only works while its mod is loaded and can be turned on or off in the mod settings (restart required). The full description of every part is shown there.
+  <description>Small fixes and tweaks for other mods, made for my own games and collected in one mod. Parts are added when I need them; it does not aim to cover any particular mod. Each part only works while its mod is loaded and can be turned on or off in the mod settings (restart required). The full description of every part is shown there.
 
 Free-ish Will:
 - Hide the Free will tab: removes the Free will tab from the colonist inspect panel (off by default).</description>

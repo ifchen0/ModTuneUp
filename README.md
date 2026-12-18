@@ -1,6 +1,7 @@
 # Mod Tune-Up: Small Tweaks for Other Mods
 
-Small fixes and tweaks for other mods, collected in one mod.
+Small fixes and tweaks for other mods, made for my own games and collected in one mod.
+Parts are added when I need them; it does not aim to cover any particular mod.
 The full description of every part is shown in game under *Options > Mod settings > Mod Tune-Up*.
 
 ## How it works
