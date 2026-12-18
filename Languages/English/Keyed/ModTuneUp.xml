@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MTU_RestartNote>Turn each fix or tweak on or off. A part only works while its mod is loaded. Changes take effect after restarting the game.</MTU_RestartNote>
+  <MTU_NoSearchMatches>No options match the search.</MTU_NoSearchMatches>
+  <MTU_RestartRequired>Restart the game to apply this change.</MTU_RestartRequired>
+  <MTU_Failed>Could not be applied (see the log); the mod it changes may have been updated. This part is off for this session.</MTU_Failed>
+  <MTU_TargetMissing>(requires {0})</MTU_TargetMissing>
+
+  <MTU_FreeWillHideTab>Hide the Free will tab</MTU_FreeWillHideTab>
+  <MTU_FreeWillHideTab_Desc>Removes the Free will tab from the colonist inspect panel to leave more room for the other tabs. Free will can still be turned on or off for each colonist in the Work tab.</MTU_FreeWillHideTab_Desc>
+</LanguageData>

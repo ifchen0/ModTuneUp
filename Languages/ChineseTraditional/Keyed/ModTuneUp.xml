@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MTU_RestartNote>可個別開關每一項修正或調整，各項目只在對應的mod載入時生效。變更在重新啟動遊戲後生效。</MTU_RestartNote>
+  <MTU_NoSearchMatches>沒有符合搜尋的選項。</MTU_NoSearchMatches>
+  <MTU_RestartRequired>重新啟動遊戲後才會套用這項變更。</MTU_RestartRequired>
+  <MTU_Failed>無法套用（詳見記錄），可能是對應的mod已更新。本次遊戲中此項目已關閉。</MTU_Failed>
+  <MTU_TargetMissing>（需要{0}）</MTU_TargetMissing>
+
+  <MTU_FreeWillHideTab>隱藏自由意志分頁</MTU_FreeWillHideTab>
+  <MTU_FreeWillHideTab_Desc>從殖民者的檢視面板移除自由意志分頁，讓其他分頁有更多空間。每位殖民者的自由意志仍可在工作分頁中開關。</MTU_FreeWillHideTab_Desc>
+</LanguageData>
