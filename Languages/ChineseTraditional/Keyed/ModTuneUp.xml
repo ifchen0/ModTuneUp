@@ -8,4 +8,7 @@
 
   <MTU_FreeWillHideTab>隱藏自由意志分頁</MTU_FreeWillHideTab>
   <MTU_FreeWillHideTab_Desc>從殖民者的檢視面板移除自由意志分頁，讓其他分頁有更多空間。每位殖民者的自由意志仍可在工作分頁中開關。</MTU_FreeWillHideTab_Desc>
+
+  <MTU_StopFarmingIcons>種植區規則按鈕改用不同圖示</MTU_StopFarmingIcons>
+  <MTU_StopFarmingIcons_Desc>種植區的三個按鈕（禁止播種、禁止採伐、只砍伐成熟的作物）因為缺少圖示，都顯示同一個紅色X。改為各自使用以原版圖案組成的圖示：幼苗加禁止符號、收穫圖示加禁止符號、收穫圖示配上熟成的金黃麥穗。</MTU_StopFarmingIcons_Desc>
 </LanguageData>

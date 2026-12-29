@@ -10,6 +10,7 @@ Full description of every part is shown in the mod settings.
 
 [h2]Parts[/h2][list]
 [*][b]Free-ish Will:[/b] hide the Free will tab on colonists (off by default).
+[*][b]Stop farming, it's enough!:[/b] distinct icons for the three growing zone buttons, made from vanilla art.
 [/list]
 
 [h2]Notes[/h2][list]

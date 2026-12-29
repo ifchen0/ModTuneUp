@@ -62,6 +62,8 @@ namespace ModTuneUp
         public static readonly List<TuneUpModule> All = new List<TuneUpModule>
         {
             new TuneUpModule("FreeWillHideTab", true, "stoneman.freewill", "Free-ish Will"),
+            new TuneUpModule("StopFarmingIcons", true, "GentleCode.StopFarmingItsEnough", "Stop farming, it's enough!")
+                { OnByDefault = true, OnActivated = StopFarmingIcons.Apply },
         };
 
         public static TuneUpModule Get(string id) => All.Find(m => m.Id == id);

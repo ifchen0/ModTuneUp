@@ -7,7 +7,10 @@
   <description>Small fixes and tweaks for other mods, made for my own games and collected in one mod. Parts are added when I need them; it does not aim to cover any particular mod. Each part only works while its mod is loaded and can be turned on or off in the mod settings (restart required). The full description of every part is shown there.
 
 Free-ish Will:
-- Hide the Free will tab: removes the Free will tab from the colonist inspect panel (off by default).</description>
+- Hide the Free will tab: removes the Free will tab from the colonist inspect panel (off by default).
+
+Stop farming, it's enough!:
+- Distinct zone policy icons: the three growing zone buttons get their own icons made from vanilla art.</description>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
   </modDependencies>

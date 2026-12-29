@@ -8,4 +8,7 @@
 
   <MTU_FreeWillHideTab>Hide the Free will tab</MTU_FreeWillHideTab>
   <MTU_FreeWillHideTab_Desc>Removes the Free will tab from the colonist inspect panel to leave more room for the other tabs. Free will can still be turned on or off for each colonist in the Work tab.</MTU_FreeWillHideTab_Desc>
+
+  <MTU_StopFarmingIcons>Distinct zone policy icons</MTU_StopFarmingIcons>
+  <MTU_StopFarmingIcons_Desc>The three growing zone buttons (no sowing, no harvesting, harvest only mature crops) all show the same red X because their icons are missing. Gives each its own icon made from vanilla art: a sprout with a cancel sign, the harvest icon with a cancel sign, and the harvest icon with ripe golden grain.</MTU_StopFarmingIcons_Desc>
 </LanguageData>
