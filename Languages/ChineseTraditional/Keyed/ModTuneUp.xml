@@ -11,4 +11,10 @@
 
   <MTU_StopFarmingIcons>種植區規則按鈕改用不同圖示</MTU_StopFarmingIcons>
   <MTU_StopFarmingIcons_Desc>種植區的三個按鈕（禁止播種、禁止採伐、只砍伐成熟的作物）因為缺少圖示，都顯示同一個紅色X。改為各自使用以原版圖案組成的圖示：幼苗加禁止符號、收穫圖示加禁止符號、收穫圖示配上熟成的金黃麥穗。</MTU_StopFarmingIcons_Desc>
+
+  <MTU_AutoCombatGhoulFrenzy>自動施放食屍鬼狂熱</MTU_AutoCombatGhoulFrenzy>
+  <MTU_AutoCombatGhoulFrenzy_Desc>食屍鬼狂熱雖然可以標記為自動使用，卻從來不會施放。開啟後，處於Auto-Combat且已標記自動使用狂熱的食屍鬼，會在目標進入20格內且技能可用時施放。</MTU_AutoCombatGhoulFrenzy_Desc>
+
+  <MTU_AutoCombatTurrets>AI Control會攻擊砲塔</MTU_AutoCombatTurrets>
+  <MTU_AutoCombatTurrets_Desc>開啟AI Control時，Auto-Combat會忽略砲塔，只剩砲塔時近戰單位會站著不動。開啟後，沒有其他敵人可打時，會去攻擊能到達且運作中的敵方砲塔。</MTU_AutoCombatTurrets_Desc>
 </LanguageData>

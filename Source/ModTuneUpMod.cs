@@ -64,6 +64,8 @@ namespace ModTuneUp
             new TuneUpModule("FreeWillHideTab", true, "stoneman.freewill", "Free-ish Will"),
             new TuneUpModule("StopFarmingIcons", true, "GentleCode.StopFarmingItsEnough", "Stop farming, it's enough!")
                 { OnByDefault = true, OnActivated = StopFarmingIcons.Apply },
+            new TuneUpModule("AutoCombatGhoulFrenzy", false, "RedMattis.AutoCombat", "Drafted Auto-Combat"),
+            new TuneUpModule("AutoCombatTurrets", false, "RedMattis.AutoCombat", "Drafted Auto-Combat"),
         };
 
         public static TuneUpModule Get(string id) => All.Find(m => m.Id == id);
